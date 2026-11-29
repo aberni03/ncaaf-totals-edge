@@ -688,8 +688,10 @@ season,week,home,away,opener,proj,edge,side,close
 2026,13,Houston,Baylor,55.5,55.7,0.2,OVER,56.5
 2026,13,Utah State,Texas State,52.0,50.0,-2.0,UNDER,53.25
 2026,13,Fresno State,Oregon State,56.5,57.0,0.5,OVER,59.25
-2026,13,Hawai'i,Sacramento State,39.0,52.0,13.0,OVER,39.5
-2026,14,Boise State,San Diego State,62.5,55.5,-7.0,UNDER,58.5
-2026,14,Utah,Texas Tech,58.0,56.9,-1.1,UNDER,59.5
+2026,13,Hawai'i,Sacramento State,39.0,52.3,13.3,OVER,39.5
+2026,14,Liberty,Jacksonville State,52.5,48.8,-3.7,UNDER,52.5
+2026,14,Utah,Texas Tech,58.0,56.9,-1.1,UNDER,60.5
+2026,14,Boise State,San Diego State,62.5,55.1,-7.4,UNDER,57.5
+2026,14,Miami,Wake Forest,56.5,56.8,0.3,OVER,57.5
 2026,14,Buffalo,Toledo,50.0,51.3,1.3,OVER,
-2026,14,Miami,Wake Forest,56.5,57.1,0.6,OVER,57.5
+2026,15,Army,Navy,41.5,50.5,9.0,OVER,
