@@ -36045,6 +36045,8 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401866466,2026,12,regular,Kent State,Miami (OH),DraftKings,9.5,8.5,46.5,45.5,285.0,-360.0
 401858314,2026,13,regular,Syracuse,Notre Dame,DraftKings,24.5,20.5,53.5,54.5,1200.0,-2400.0
 401858314,2026,13,regular,Syracuse,Notre Dame,Bovada,24.5,25.0,53.0,53.0,1200.0,-2800.0
+401869542,2026,14,regular,Boise State,San Diego State,DraftKings,-16.5,-15.5,57.5,57.5,-800.0,550.0
+401869542,2026,14,regular,Boise State,San Diego State,Bovada,-17.0,-16.5,58.0,58.0,-725.0,500.0
 401868178,2026,12,regular,Eastern Illinois,Charleston Southern,DraftKings,-1.5,-1.5,42.5,43.5,-149.0,118.0
 401868117,2026,12,regular,Montana State,Montana,DraftKings,-9.5,-8.5,65.5,65.5,-359.0,269.0
 401867864,2026,12,regular,South Dakota State,Indiana State,DraftKings,-35.5,-34.5,55.5,56.5,,
@@ -36106,14 +36108,12 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401856880,2026,13,regular,Utah,West Virginia,DraftKings,-24.5,-20.5,65.5,68.5,-2400.0,1200.0
 401861969,2026,13,regular,Wyoming,UConn,DraftKings,3.5,2.5,44.5,49.5,142.0,-170.0
 401861969,2026,13,regular,Wyoming,UConn,Bovada,4.0,3.0,44.5,48.5,135.0,-160.0
-401858318,2026,14,regular,Miami,Wake Forest,DraftKings,-3.5,-3.0,58.5,56.5,-166.0,140.0
-401858318,2026,14,regular,Miami,Wake Forest,Bovada,-3.5,-3.0,58.5,58.5,-163.0,138.0
 401856761,2026,13,regular,Kentucky,Louisville,Bovada,3.0,3.0,53.0,55.5,132.0,-155.0
 401856761,2026,13,regular,Kentucky,Louisville,DraftKings,3.0,-1.5,53.5,54.5,130.0,-155.0
-401869542,2026,14,regular,Boise State,San Diego State,DraftKings,-16.5,-15.5,57.5,57.5,-750.0,525.0
-401869542,2026,14,regular,Boise State,San Diego State,Bovada,-17.0,-16.5,58.0,58.0,-725.0,500.0
 401856878,2026,13,regular,Iowa State,Kansas State,DraftKings,-6.0,-5.5,51.5,54.5,-238.0,195.0
 401856878,2026,13,regular,Iowa State,Kansas State,Bovada,-6.0,-4.5,51.5,55.0,-200.0,170.0
+401858318,2026,14,regular,Miami,Wake Forest,DraftKings,-3.5,-3.0,57.5,56.5,-166.0,140.0
+401858318,2026,14,regular,Miami,Wake Forest,Bovada,-3.5,-3.0,58.5,58.5,-163.0,138.0
 401856763,2026,13,regular,Missouri,Oklahoma,DraftKings,1.5,-1.5,42.5,42.5,-108.0,-112.0
 401856763,2026,13,regular,Missouri,Oklahoma,Bovada,-1.0,-1.5,42.0,41.5,-120.0,100.0
 401871103,2026,13,regular,Old Dominion,Southern Miss,DraftKings,-3.5,-4.5,48.5,50.5,-180.0,150.0
@@ -36245,9 +36245,9 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401869546,2026,14,regular,Georgia Southern,Louisiana Tech,DraftKings,-2.5,-3.5,52.5,51.5,-142.0,120.0
 401934100,2026,13,regular,Tennessee Tech,Dayton,DraftKings,-23.5,-21.5,51.5,55.5,-2500.0,1000.0
 401934102,2026,13,regular,Montana,Incarnate Word,DraftKings,-7.5,-4.5,66.5,65.5,-282.0,217.0
-401869536,2026,14,regular,Buffalo,Toledo,Bovada,7.5,7.5,49.0,49.0,255.0,-310.0
-401869536,2026,14,regular,Buffalo,Toledo,DraftKings,7.5,7.5,49.5,49.5,240.0,-298.0
 401869534,2026,14,regular,UCLA,Indiana,Bovada,14.0,14.0,38.0,39.5,460.0,-625.0
 401869534,2026,14,regular,UCLA,Indiana,DraftKings,14.0,13.5,38.5,39.5,455.0,-625.0
+401869536,2026,14,regular,Buffalo,Toledo,Bovada,7.0,7.5,49.0,49.0,255.0,-310.0
+401869536,2026,14,regular,Buffalo,Toledo,DraftKings,7.5,7.5,49.5,49.5,235.0,-290.0
 401874049,2026,14,regular,New Mexico,North Dakota State,DraftKings,-7.0,-7.0,39.5,40.5,-270.0,220.0
-401874049,2026,14,regular,New Mexico,North Dakota State,Bovada,-7.5,-6.5,40.0,39.5,,
+401874049,2026,14,regular,New Mexico,North Dakota State,Bovada,-7.5,-6.5,39.5,39.5,,
