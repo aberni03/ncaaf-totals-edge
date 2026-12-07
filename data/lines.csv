@@ -36261,3 +36261,11 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401934105,2026,14,regular,Montana State,Harvard,DraftKings,-20.5,-18.5,55.5,56.5,-2100.0,910.0
 401934109,2026,14,regular,Stephen F. Austin,Lehigh,DraftKings,-17.5,-16.5,50.5,51.5,-1540.0,770.0
 401872642,2026,14,regular,Prairie View A&M,Alabama A&M,DraftKings,-1.5,-1.5,50.5,50.5,-130.0,105.0
+401874295,2026,1,postseason,BYU,Indiana,DraftKings,1.5,2.5,43.5,42.5,-102.0,-118.0
+401874295,2026,1,postseason,BYU,Indiana,Bovada,-1.0,1.0,44.0,44.0,,
+401874296,2026,1,postseason,Tennessee,Iowa,DraftKings,-4.0,-6.0,37.5,36.5,-225.0,185.0
+401874296,2026,1,postseason,Tennessee,Iowa,Bovada,-4.0,-5.0,37.5,37.5,,
+401874297,2026,1,postseason,Texas,Boise State,DraftKings,-20.5,-20.5,51.5,50.5,-1450.0,850.0
+401874297,2026,1,postseason,Texas,Boise State,Bovada,-20.0,-20.0,,,,
+401874298,2026,1,postseason,Miami,Texas Tech,DraftKings,-6.5,-6.5,63.5,64.5,-250.0,205.0
+401874298,2026,1,postseason,Miami,Texas Tech,Bovada,,,63.5,63.5,,
