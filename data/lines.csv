@@ -33820,8 +33820,8 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401866664,2026,7,regular,Maine,Bryant,DraftKings,-1.5,1.5,45.5,44.5,-150.0,120.0
 401866663,2026,7,regular,Sacred Heart,Hampton,DraftKings,-14.5,-13.5,43.5,45.5,-880.0,544.0
 401867830,2026,7,regular,Cornell,Lehigh,DraftKings,11.5,11.5,46.5,46.5,317.0,-435.0
-401862844,2026,15,regular,Army,Navy,Bovada,2.0,-1.0,37.5,38.0,-115.0,-105.0
-401862844,2026,15,regular,Army,Navy,DraftKings,2.5,2.5,37.5,37.5,105.0,-125.0
+401862844,2026,15,regular,Army,Navy,Bovada,2.5,-1.0,37.0,38.0,-115.0,-105.0
+401862844,2026,15,regular,Army,Navy,DraftKings,2.5,2.5,37.5,37.5,114.0,-135.0
 401856731,2026,8,regular,South Carolina,Tennessee,DraftKings,-2.5,2.5,50.5,51.5,-135.0,114.0
 401856731,2026,8,regular,South Carolina,Tennessee,Bovada,-2.5,1.0,50.5,50.5,-105.0,-115.0
 401858274,2026,8,regular,Miami,Pittsburgh,DraftKings,-20.5,-23.5,50.5,53.5,-1800.0,1000.0
@@ -36270,10 +36270,10 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401874296,2026,1,postseason,Tennessee,Iowa,DraftKings,-4.0,-6.0,36.5,36.5,-198.0,164.0
 401874296,2026,1,postseason,Tennessee,Iowa,Bovada,-4.0,-5.0,37.0,37.5,,
 401874297,2026,1,postseason,Texas,Boise State,DraftKings,-20.5,-20.5,51.5,50.5,-1450.0,850.0
-401874297,2026,1,postseason,Texas,Boise State,Bovada,-21.0,-20.0,,,,
+401874297,2026,1,postseason,Texas,Boise State,Bovada,-20.5,-20.0,,,,
 401874298,2026,1,postseason,Miami,Texas Tech,DraftKings,-7.0,-6.5,64.5,64.5,-265.0,215.0
 401874298,2026,1,postseason,Miami,Texas Tech,Bovada,-7.0,-7.0,64.5,63.5,,
-401874407,2026,1,postseason,Middle Tennessee,App State,DraftKings,3.5,4.0,52.5,53.5,145.0,-175.0
+401874407,2026,1,postseason,Middle Tennessee,App State,DraftKings,3.5,4.0,53.5,53.5,145.0,-175.0
 401874407,2026,1,postseason,Middle Tennessee,App State,Bovada,3.0,4.0,53.0,53.0,163.0,-188.0
 401874409,2026,1,postseason,Miami (OH),Delaware,Bovada,2.5,-2.0,55.5,56.0,-130.0,110.0
 401874409,2026,1,postseason,Miami (OH),Delaware,DraftKings,3.0,-2.5,55.5,55.5,114.0,-135.0
@@ -36283,7 +36283,7 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401874411,2026,1,postseason,Washington,Arizona State,DraftKings,-4.5,-4.5,50.5,49.5,-205.0,170.0
 401874412,2026,1,postseason,Jacksonville State,Louisiana,Bovada,-1.0,-1.0,51.5,51.5,-120.0,100.0
 401874412,2026,1,postseason,Jacksonville State,Louisiana,DraftKings,-1.5,-1.5,51.5,51.5,-115.0,-105.0
-401874413,2026,1,postseason,Air Force,UTSA,Bovada,-7.0,-7.0,53.5,53.5,-280.0,230.0
+401874413,2026,1,postseason,Air Force,UTSA,Bovada,-7.5,-7.0,53.5,53.5,-280.0,230.0
 401874413,2026,1,postseason,Air Force,UTSA,DraftKings,-7.5,-7.5,53.5,53.5,-290.0,235.0
 401874414,2026,1,postseason,New Mexico,Liberty,Bovada,3.0,2.5,42.0,42.0,112.0,-132.0
 401874414,2026,1,postseason,New Mexico,Liberty,DraftKings,3.0,2.5,41.5,41.5,130.0,-155.0
@@ -36308,36 +36308,36 @@ game_id,season,week,season_type,home,away,provider,spread,spread_open,over_under
 401874426,2026,1,postseason,Oregon,Houston,Bovada,-4.0,-4.0,56.0,56.0,-188.0,163.0
 401874426,2026,1,postseason,Oregon,Houston,DraftKings,-4.0,-4.0,55.5,55.5,-192.0,160.0
 401874427,2026,1,postseason,Auburn,Louisville,Bovada,-7.5,-1.5,50.0,55.0,-125.0,105.0
-401874427,2026,1,postseason,Auburn,Louisville,DraftKings,-7.5,-7.0,49.5,49.5,-270.0,220.0
+401874427,2026,1,postseason,Auburn,Louisville,DraftKings,-7.0,-7.0,49.5,49.5,-270.0,220.0
 401874428,2026,1,postseason,Kentucky,Penn State,Bovada,-3.0,-3.0,46.5,46.5,-163.0,138.0
 401874428,2026,1,postseason,Kentucky,Penn State,DraftKings,-3.0,-3.0,46.5,46.5,-155.0,130.0
 401874429,2026,1,postseason,Nebraska,Florida,Bovada,3.0,2.5,47.0,47.0,115.0,-135.0
-401874429,2026,1,postseason,Nebraska,Florida,DraftKings,3.0,2.5,47.5,47.5,124.0,-148.0
+401874429,2026,1,postseason,Nebraska,Florida,DraftKings,3.0,2.5,47.5,47.5,130.0,-155.0
 401874395,2026,1,postseason,LSU,Iowa State,Bovada,-6.0,-6.5,52.0,52.0,-245.0,205.0
 401874395,2026,1,postseason,LSU,Iowa State,DraftKings,-6.5,-6.5,51.5,52.5,-258.0,210.0
 401874403,2026,1,postseason,Tulsa,Kennesaw State,Bovada,-7.0,-8.0,53.0,55.0,-330.0,265.0
 401874403,2026,1,postseason,Tulsa,Kennesaw State,DraftKings,-7.0,-6.5,53.5,53.5,-290.0,235.0
-401874405,2026,1,postseason,Florida Atlantic,UConn,Bovada,3.0,4.0,65.5,65.5,167.0,-195.0
+401874405,2026,1,postseason,Florida Atlantic,UConn,Bovada,2.5,4.0,65.5,65.5,167.0,-195.0
 401874405,2026,1,postseason,Florida Atlantic,UConn,DraftKings,3.0,3.0,65.5,65.5,130.0,-155.0
 401874408,2026,1,postseason,Texas State,Western Michigan,Bovada,-10.0,-7.0,56.5,55.5,-285.0,235.0
 401874408,2026,1,postseason,Texas State,Western Michigan,DraftKings,-10.0,-7.5,56.5,55.5,-360.0,285.0
 401874420,2026,1,postseason,Central Michigan,Marshall,Bovada,2.0,2.0,49.0,50.0,110.0,-130.0
-401874420,2026,1,postseason,Central Michigan,Marshall,DraftKings,2.5,2.5,48.5,49.5,105.0,-125.0
+401874420,2026,1,postseason,Central Michigan,Marshall,DraftKings,2.5,2.5,48.5,49.5,110.0,-130.0
 401923399,2026,1,postseason,North Dakota State,Ohio,Bovada,-11.0,-10.0,44.5,44.5,-410.0,315.0
 401923399,2026,1,postseason,North Dakota State,Ohio,DraftKings,-10.0,-10.0,44.5,44.5,-440.0,340.0
 401932016,2026,1,postseason,Fresno State,South Alabama,Bovada,-5.0,-6.0,56.0,55.5,-230.0,190.0
 401932016,2026,1,postseason,Fresno State,South Alabama,DraftKings,-5.5,-6.0,55.5,55.5,-218.0,180.0
 401915245,2026,1,postseason,Oregon State,Stanford,Bovada,-2.0,-1.5,65.5,66.0,-122.0,102.0
-401915245,2026,1,postseason,Oregon State,Stanford,DraftKings,-1.5,-1.5,65.5,65.5,-125.0,105.0
+401915245,2026,1,postseason,Oregon State,Stanford,DraftKings,-1.5,-1.5,65.5,65.5,-130.0,110.0
 401915453,2026,1,postseason,Arizona,Duke,Bovada,-4.5,-5.5,51.0,51.0,-225.0,185.0
-401915453,2026,1,postseason,Arizona,Duke,DraftKings,-5.5,-5.5,51.5,51.5,-205.0,170.0
+401915453,2026,1,postseason,Arizona,Duke,DraftKings,-4.5,-5.5,51.5,51.5,-205.0,170.0
 401874396,2026,1,postseason,UCLA,SMU,Bovada,-4.0,-4.5,49.0,49.0,-205.0,172.0
 401874396,2026,1,postseason,UCLA,SMU,DraftKings,-4.5,-4.5,48.5,49.5,-198.0,164.0
 401874430,2026,1,postseason,Ole Miss,USC,Bovada,-1.0,-1.0,58.5,58.5,-108.0,-112.0
 401874430,2026,1,postseason,Ole Miss,USC,DraftKings,-1.5,1.5,58.5,58.5,-108.0,-112.0
 401874431,2026,1,postseason,Missouri,Baylor,Bovada,-2.5,-7.0,44.0,48.0,-275.0,225.0
-401874431,2026,1,postseason,Missouri,Baylor,DraftKings,-2.5,-6.5,43.5,48.5,-142.0,120.0
+401874431,2026,1,postseason,Missouri,Baylor,DraftKings,-2.5,-6.5,43.5,48.5,-135.0,114.0
 401874432,2026,1,postseason,Wisconsin,Oklahoma,Bovada,4.0,5.0,37.5,37.5,176.0,-215.0
-401874432,2026,1,postseason,Wisconsin,Oklahoma,DraftKings,4.5,5.5,37.5,37.5,185.0,-225.0
+401874432,2026,1,postseason,Wisconsin,Oklahoma,DraftKings,4.0,5.5,37.5,37.5,185.0,-225.0
 401874433,2026,1,postseason,Louisiana Tech,Memphis,Bovada,-2.5,-2.5,59.5,59.5,-142.0,122.0
 401874433,2026,1,postseason,Louisiana Tech,Memphis,DraftKings,-2.5,-2.5,59.5,59.5,-142.0,120.0
