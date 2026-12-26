@@ -4,96 +4,96 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 1,Sat 08/29,3:30 PM,2026-08-29T15:30:00-04:00,Virginia,NC State,0,49.9,,,,,,42,,,,ESPN,,0.71,,-
 1,Sat 08/29,5:30 PM,2026-08-29T17:30:00-04:00,North Dakota State,Jacksonville State,0,46.8,,,,,,40,,,,CBSSN,,0.73,,-
 1,Sat 08/29,6:30 PM,2026-08-29T18:30:00-04:00,Eastern Michigan,Sacramento State,0,49.7,,,,,,45,,,,ESPN+,,0.71,,-
-1,Sat 08/29,7:00 PM,2026-08-29T19:00:00-04:00,Stanford,Hawai'i,0,55.6,,,,,,64,,,,ACC Network,,0.71,,-
 1,Sat 08/29,7:00 PM,2026-08-29T19:00:00-04:00,Florida State,New Mexico State,0,52.8,,,,,,51,,,,The CW Network,,0.71,,-
+1,Sat 08/29,7:00 PM,2026-08-29T19:00:00-04:00,Stanford,Hawai'i,0,55.6,,,,,,64,,,,ACC Network,,0.71,,-
 1,Sat 08/29,10:00 PM,2026-08-29T22:00:00-04:00,UNLV,Memphis,0,58.0,,,,,,48,,,,FOX,,0.71,,-
 1,Thu 09/03,6:00 PM,2026-09-03T18:00:00-04:00,Rutgers,Massachusetts,0,53.4,,,,,,58,,,,BTN,,0.71,,-
 1,Thu 09/03,7:00 PM,2026-09-03T19:00:00-04:00,Wake Forest,Akron,0,54.8,,,,,,54,,4.0,,ACC Network,,0.71,,-
 1,Thu 09/03,8:00 PM,2026-09-03T20:00:00-04:00,Georgia Tech,Colorado,0,50.2,,,,,,27,,,,ESPN,,0.71,,-
 1,Thu 09/03,9:00 PM,2026-09-03T21:00:00-04:00,Illinois,UAB,0,50.4,,,,,,65,,,,BTN,,0.71,,-
 1,Fri 09/04,6:30 PM,2026-09-04T18:30:00-04:00,Eastern Michigan,San José State,0,49.4,,,,,,48,,,,ESPN+,,0.71,,-
-1,Fri 09/04,8:00 PM,2026-09-04T20:00:00-04:00,Oklahoma,UTEP,0,47.8,,,,,,51,,17.0,,SECN+,,0.71,,-
 1,Fri 09/04,8:00 PM,2026-09-04T20:00:00-04:00,Michigan State,Toledo,0,43.7,,,,,,50,,,,FS1,,0.72,,-
+1,Fri 09/04,8:00 PM,2026-09-04T20:00:00-04:00,Oklahoma,UTEP,0,47.8,,,,,,51,,17.0,,SECN+,,0.71,,-
 1,Fri 09/04,9:00 PM,2026-09-04T21:00:00-04:00,USC,Fresno State,0,56.6,,,,,,39,,12.0,,FOX,,0.71,,-
 1,Fri 09/04,9:00 PM,2026-09-04T21:00:00-04:00,Stanford,Miami,0,58.1,,,,,,51,,,6.0,ESPN,,0.73,,-
+1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Nebraska,Ohio,0,47.5,,,,,,70,,,,FS1,,0.71,,-
+1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Alabama,East Carolina,0,51.3,,,,,,58,,13.0,,ABC,,0.71,,-
 1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Houston,Oregon State,0,58.2,,,,,,53,,16.0,,ESPN,,0.71,,-
 1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Indiana,North Texas,0,55.6,,,,,,68,,8.0,,FOX,,0.74,,-
-1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Alabama,East Carolina,0,51.3,,,,,,58,,13.0,,ABC,,0.71,,-
 1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,West Virginia,Coastal Carolina,0,60.0,,,,,,55,,,,TNT,,0.71,,-
 1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,James Madison,Liberty,0,53.0,,,,,,33,,,,ESPNU,,0.72,,-
-1,Sat 09/05,12:00 PM,2026-09-05T12:00:00-04:00,Nebraska,Ohio,0,47.5,,,,,,70,,,,FS1,,0.71,,-
-1,Sat 09/05,12:30 PM,2026-09-05T12:30:00-04:00,Pittsburgh,Miami (OH),0,43.3,,,,,,73,,,,The CW Network,,0.71,,-
 1,Sat 09/05,12:30 PM,2026-09-05T12:30:00-04:00,Ohio State,Ball State,0,54.2,,,,,,59,,22.0,,BTN,,0.71,,-
+1,Sat 09/05,12:30 PM,2026-09-05T12:30:00-04:00,Pittsburgh,Miami (OH),0,43.3,,,,,,73,,,,The CW Network,,0.71,,-
 1,Sat 09/05,12:45 PM,2026-09-05T12:45:00-04:00,South Carolina,Kent State,0,51.6,,,,,,57,,,,SEC Network,,0.71,,-
 1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Texas,Texas State,0,50.5,,,,,,66,,5.0,,ESPN,,0.73,,-
-1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Oregon,Boise State,0,58.4,,,,,,61,,20.0,21.0,CBS,,0.72,,-
 1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Penn State,Marshall,0,51.6,,,,,,45,,,,FS1,,0.71,,-
+1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Oregon,Boise State,0,58.4,,,,,,61,,20.0,21.0,CBS,,0.72,,-
+1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Cincinnati,Boston College,0,49.3,,,,,,49,,,,FOX,,0.71,,-
 1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Auburn,Baylor,1,49.6,,,,,,33,,23.0,,ABC,,0.71,,-
 1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Duke,Tulane,0,52.1,,,,,,20,,,,ACC Network,,0.71,,-
-1,Sat 09/05,3:30 PM,2026-09-05T15:30:00-04:00,Cincinnati,Boston College,0,49.3,,,,,,49,,,,FOX,,0.71,,-
 1,Sat 09/05,3:45 PM,2026-09-05T15:45:00-04:00,Tulsa,Oklahoma State,0,58.6,,,,,,34,,,,ESPNU,,0.71,,-
 1,Sat 09/05,4:15 PM,2026-09-05T16:15:00-04:00,Iowa,Northern Illinois,0,50.0,,,,,,40,,11.0,,BTN,,0.71,,-
 1,Sat 09/05,6:00 PM,2026-09-05T18:00:00-04:00,Colorado State,Wyoming,0,63.2,,,,,,48,,,,USA Net,,0.71,,-
 1,Sat 09/05,7:00 PM,2026-09-05T19:00:00-04:00,Troy,Sam Houston,0,50.1,,,,,,45,,,,ESPN+,,0.71,,-
-1,Sat 09/05,7:00 PM,2026-09-05T19:00:00-04:00,Memphis,Arkansas State,0,59.2,,,,,,66,,,,ESPN+,,0.71,,-
 1,Sat 09/05,7:00 PM,2026-09-05T19:00:00-04:00,South Florida,Florida International,0,50.2,,,,,,28,,,,ESPN+,,0.71,,-
+1,Sat 09/05,7:00 PM,2026-09-05T19:00:00-04:00,Memphis,Arkansas State,0,59.2,,,,,,66,,,,ESPN+,,0.71,,-
 1,Sat 09/05,7:00 PM,2026-09-05T19:00:00-04:00,Texas A&M,Missouri State,0,50.1,,,,,,50,,,,ESPN,,0.71,,-
 1,Sat 09/05,7:30 PM,2026-09-05T19:30:00-04:00,Mississippi State,UL Monroe,0,53.3,,,,,,75,,,,ESPNU,,0.71,,-
-1,Sat 09/05,7:30 PM,2026-09-05T19:30:00-04:00,LSU,Clemson,0,40.6,,,,,,61,,,,ABC,,0.71,,-
 1,Sat 09/05,7:30 PM,2026-09-05T19:30:00-04:00,Michigan,Western Michigan,0,44.5,,,,,,25,,,,NBC,,0.71,,-
+1,Sat 09/05,7:30 PM,2026-09-05T19:30:00-04:00,LSU,Clemson,0,40.6,,,,,,61,,,,ABC,,0.71,,-
 1,Sat 09/05,7:45 PM,2026-09-05T19:45:00-04:00,Florida,Florida Atlantic,0,57.8,,,,,,87,,18.0,,SEC Network,,0.71,,-
 1,Sat 09/05,10:00 PM,2026-09-05T22:00:00-04:00,Hawai'i,UNLV,0,54.1,,,,,,27,,,,The CW Network,,0.71,,-
 1,Sat 09/05,10:00 PM,2026-09-05T22:00:00-04:00,New Mexico,Central Michigan,0,44.9,,,,,,45,,25.0,,FS1,,0.72,,-
-1,Sat 09/05,10:30 PM,2026-09-05T22:30:00-04:00,California,UCLA,0,55.5,,,,,,69,,,15.0,ESPN,,0.71,,-
 1,Sat 09/05,10:30 PM,2026-09-05T22:30:00-04:00,Nevada,Western Kentucky,0,49.6,,,,,,63,,,,CBSSN,,0.71,,-
+1,Sat 09/05,10:30 PM,2026-09-05T22:30:00-04:00,California,UCLA,0,55.5,,,,,,69,,,15.0,ESPN,,0.71,,-
 1,Sun 09/06,4:00 PM,2026-09-06T16:00:00-04:00,Washington,Washington State,0,50.3,,,,,,34,,19.0,,NBC,,0.71,,-
-1,Sun 09/06,7:30 PM,2026-09-06T19:30:00-04:00,Ole Miss,Louisville,1,58.0,,,,,,79,,24.0,,ABC,,0.71,,-
 1,Sun 09/06,7:30 PM,2026-09-06T19:30:00-04:00,Notre Dame,Wisconsin,1,39.8,,,,,,54,,3.0,,NBC,,0.71,,-
+1,Sun 09/06,7:30 PM,2026-09-06T19:30:00-04:00,Ole Miss,Louisville,1,58.0,,,,,,79,,24.0,,ABC,,0.71,,-
 1,Mon 09/07,7:30 PM,2026-09-07T19:30:00-04:00,Florida State,SMU,0,55.2,,,,,,51,,,,ESPN,,0.71,,-
 2,Fri 09/11,7:30 PM,2026-09-11T19:30:00-04:00,Boston College,Rutgers,0,51.4,,,,,,49,,,,ESPN2,,0.71,,-
 2,Fri 09/11,8:00 PM,2026-09-11T20:00:00-04:00,Kansas,Missouri,0,48.7,,,,,,59,,,,FOX,,0.71,,-
 2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Texas A&M,Arizona State,0,46.2,,,,,,68,,,,ABC,,0.71,,-
-2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Purdue,Wake Forest,0,55.9,,,,,,74,,,4.0,FS1,,0.71,,-
 2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Temple,Penn State,0,51.4,,,,,,36,,,,ESPN2,,0.71,,-
-2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Oklahoma State,Oregon,0,55.5,,,,,,70,,,20.0,ESPN,,0.71,,-
-2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Army,South Florida,0,47.3,,,,,,52,,,,CBSSN,,0.71,,-
-2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Virginia Tech,Old Dominion,0,47.0,,,,,,65,,,,The CW Network,,0.71,,-
 2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,East Carolina,App State,0,44.5,,,,,,51,,,,ESPNU,,0.71,,-
+2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Virginia Tech,Old Dominion,0,47.0,,,,,,65,,,,The CW Network,,0.71,,-
+2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Army,South Florida,0,47.3,,,,,,52,,,,CBSSN,,0.71,,-
 2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Michigan,Oklahoma,0,43.3,,,,,,27,,,17.0,FOX,,0.71,,-
+2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Oklahoma State,Oregon,0,55.5,,,,,,70,,,20.0,ESPN,,0.71,,-
 2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Kansas State,Washington State,0,52.8,,,,,,41,,,,TNT,,0.71,,-
+2,Sat 09/12,12:00 PM,2026-09-12T12:00:00-04:00,Purdue,Wake Forest,0,55.9,,,,,,74,,,4.0,FS1,,0.71,,-
 2,Sat 09/12,12:45 PM,2026-09-12T12:45:00-04:00,Georgia,Western Kentucky,0,61.0,,,,,,90,,1.0,,SEC Network,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Minnesota,Mississippi State,0,53.4,,,,,,51,,,,CBS,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Texas State,UTSA,0,60.6,,,,,,57,,,,CW,,0.73,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Pittsburgh,UCF,0,47.3,,,,,,19,,,,ESPN2,,0.71,,-
 2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,UAB,UL Monroe,0,49.7,,,,,,46,,,,ESPN+,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Kentucky,Alabama,0,49.4,,,,,,62,,,13.0,ABC,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Syracuse,California,0,59.6,,,,,,39,,,,ACC Network,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Texas State,UTSA,0,60.6,,,,,,57,,,,CW,,0.73,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Notre Dame,Rice,0,46.2,,,,,,52,,3.0,,NBC,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Illinois,Duke,0,47.1,,,,,,58,,,,FS1,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Pittsburgh,UCF,0,47.3,,,,,,19,,,,ESPN2,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Minnesota,Mississippi State,0,53.4,,,,,,51,,,,CBS,,0.71,,-
 2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,BYU,Arizona,0,50.3,,,,,,45,,10.0,14.0,FOX,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Michigan State,Eastern Michigan,0,48.6,,,,,,42,,,,BTN,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Syracuse,California,0,59.6,,,,,,39,,,,ACC Network,,0.71,,-
 2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Washington,Utah State,0,47.8,,,,,,30,,19.0,,BTN,,0.71,,-
 2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,UConn,Maryland,0,48.0,,,,,,52,,,,CBSSN,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Michigan State,Eastern Michigan,0,48.6,,,,,,42,,,,BTN,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Illinois,Duke,0,47.1,,,,,,58,,,,FS1,,0.71,,-
-2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Notre Dame,Rice,0,46.2,,,,,,52,,3.0,,NBC,,0.71,,-
+2,Sat 09/12,3:30 PM,2026-09-12T15:30:00-04:00,Kentucky,Alabama,0,49.4,,,,,,62,,,13.0,ABC,,0.71,,-
 2,Sat 09/12,3:45 PM,2026-09-12T15:45:00-04:00,North Texas,UNLV,0,62.4,,,,,,50,,,,ESPNU,,0.73,,-
 2,Sat 09/12,4:15 PM,2026-09-12T16:15:00-04:00,Vanderbilt,Delaware,0,52.7,,,,,,61,,,,SEC Network,,0.71,,-
-2,Sat 09/12,6:00 PM,2026-09-12T18:00:00-04:00,Ohio,Jacksonville State,0,50.4,,,,,,56,,,,ESPN+,,0.72,,-
 2,Sat 09/12,6:00 PM,2026-09-12T18:00:00-04:00,Boise State,Memphis,0,65.7,,,,,,58,,21.0,,USA Net,,0.72,,-
 2,Sat 09/12,6:00 PM,2026-09-12T18:00:00-04:00,Florida International,Buffalo,0,52.3,,,,,,53,,,,ESPN+,,0.72,,-
+2,Sat 09/12,6:00 PM,2026-09-12T18:00:00-04:00,Ohio,Jacksonville State,0,50.4,,,,,,56,,,,ESPN+,,0.72,,-
 2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Georgia Tech,Tennessee,0,49.6,,,,,,69,,,7.0,ESPN,,0.71,,-
-2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Sam Houston,Tulsa,0,48.6,,,,,,40,,,,ESPN+,,0.71,,-
 2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Kennesaw State,Georgia State,0,53.7,,,,,,48,,,,ESPN+,,0.71,,-
-2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Nebraska,Bowling Green,0,48.0,,,,,,63,,,,FS1,,0.71,,-
+2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Sam Houston,Tulsa,0,48.6,,,,,,40,,,,ESPN+,,0.71,,-
 2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Tulane,South Alabama,0,54.6,,,,,,52,,,,ESPN+,,0.72,,-
+2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Nebraska,Bowling Green,0,48.0,,,,,,63,,,,FS1,,0.71,,-
 2,Sat 09/12,7:00 PM,2026-09-12T19:00:00-04:00,Marshall,Middle Tennessee,0,56.0,,,,,,54,,,,ESPN+,,0.71,,-
 2,Sat 09/12,7:15 PM,2026-09-12T19:15:00-04:00,UCLA,San Diego State,0,43.9,,,,,,38,,15.0,,BTN,,0.73,,-
-2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Florida Atlantic,Navy,0,59.6,,,,,,68,,,,ESPNU,,0.71,,-
-2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,LSU,Louisiana Tech,0,52.0,,,,,,59,,,,SECN+,,0.71,,-
-2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Clemson,Georgia Southern,0,44.6,,,,,,29,,,,ACC Network,,0.72,,-
-2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Oregon State,Texas Tech,0,60.7,,,,,,59,,,9.0,CBS,,0.73,,-
-2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Iowa,Iowa State,0,49.5,,,,,,29,,11.0,,NBC,,0.71,,-
 2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Texas,Ohio State,0,46.2,,,,,,47,,5.0,22.0,ABC,,0.72,,-
-2,Sat 09/12,7:45 PM,2026-09-12T19:45:00-04:00,Ole Miss,Charlotte,0,57.3,,,,,,50,,24.0,,ESPN2,,0.71,,-
+2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Clemson,Georgia Southern,0,44.6,,,,,,29,,,,ACC Network,,0.72,,-
+2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Florida Atlantic,Navy,0,59.6,,,,,,68,,,,ESPNU,,0.71,,-
+2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Oregon State,Texas Tech,0,60.7,,,,,,59,,,9.0,CBS,,0.73,,-
+2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,LSU,Louisiana Tech,0,52.0,,,,,,59,,,,SECN+,,0.71,,-
+2,Sat 09/12,7:30 PM,2026-09-12T19:30:00-04:00,Iowa,Iowa State,0,49.5,,,,,,29,,11.0,,NBC,,0.71,,-
 2,Sat 09/12,7:45 PM,2026-09-12T19:45:00-04:00,Auburn,Southern Miss,0,54.0,,,,,,51,,23.0,,SEC Network,,0.71,,-
+2,Sat 09/12,7:45 PM,2026-09-12T19:45:00-04:00,Ole Miss,Charlotte,0,57.3,,,,,,50,,24.0,,ESPN2,,0.71,,-
 2,Sat 09/12,10:00 PM,2026-09-12T22:00:00-04:00,Air Force,North Dakota State,0,45.9,,,,,,70,,,,FS1,,0.72,,-
 2,Sat 09/12,10:15 PM,2026-09-12T22:15:00-04:00,Utah,Arkansas,0,56.5,,,,,,53,,2.0,,ESPN,,0.71,,-
 2,Sat 09/12,10:30 PM,2026-09-12T22:30:00-04:00,Fresno State,Sacramento State,0,50.5,,,,,,52,,,,CBSSN,,0.71,,-
@@ -169,8 +169,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Ohio State,Illinois,0,55.5,,54.0,1.5,OVER,,61,,22.0,,FOX,,0.71,1.5,-
 4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Texas Tech,Sam Houston,0,54.0,,55.0,-1.0,UNDER,,63,,9.0,,TNT,,0.72,1.0,-
 4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Kent State,Ball State,0,49.1,,49.5,-0.4,UNDER,,39,,,,ESPN+,,0.71,0.4,-
-4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Boston College,Virginia Tech,0,51.7,,52.0,-0.3,UNDER,,35,,,,ACC Network,,0.71,0.3,-
 4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Baylor,Colorado,0,54.7,,55.0,-0.3,UNDER,,36,,,,ESPN2,,0.71,0.3,-
+4,Sat 09/26,12:00 PM,2026-09-26T12:00:00-04:00,Boston College,Virginia Tech,0,51.7,,52.0,-0.3,UNDER,,35,,,,ACC Network,,0.71,0.3,-
 4,Sat 09/26,12:45 PM,2026-09-26T12:45:00-04:00,Kentucky,South Alabama,0,54.1,,55.0,-0.9,UNDER,,66,,,,SEC Network,,0.71,0.9,-
 4,Sat 09/26,1:30 PM,2026-09-26T13:30:00-04:00,Maryland,UCLA,0,55.2,,58.0,-2.8,UNDER,,57,,,15.0,BTN,,0.71,2.8,-
 4,Sat 09/26,2:00 PM,2026-09-26T14:00:00-04:00,Georgia State,Northern Illinois,0,56.7,,55.0,1.7,OVER,,49,,,,ESPN+,,0.71,1.7,-
@@ -259,8 +259,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 5,Sat 10/03,7:00 PM,2026-10-03T19:00:00-04:00,Rice,UTSA,0,54.7,,54.5,0.2,OVER,,30,,,,ESPN+,,0.72,0.2,-
 5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,Boise State,Utah State,0,53.7,,50.0,3.7,OVER,,55,,21.0,,CBSSN,,0.72,3.7,LEAN
 5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,USC,Washington,0,58.6,,55.5,3.1,OVER,,46,,12.0,19.0,NBC,,0.71,3.1,LEAN
-5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,Louisiana Tech,Army,0,47.5,,46.5,1.0,OVER,,60,,,,ESPN+,,0.71,1.0,-
 5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,Clemson,Miami,0,50.0,,49.0,1.0,OVER,,54,,,6.0,ABC,,0.72,1.0,-
+5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,Louisiana Tech,Army,0,47.5,,46.5,1.0,OVER,,60,,,,ESPN+,,0.71,1.0,-
 5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,Colorado,Texas Tech,0,50.8,,50.0,0.8,OVER,,36,,,9.0,FOX,,0.72,0.8,-
 5,Sat 10/03,7:30 PM,2026-10-03T19:30:00-04:00,South Florida,Temple,0,50.8,,51.5,-0.7,UNDER,,30,,,,ESPNU,,0.71,0.7,-
 5,Sat 10/03,8:00 PM,2026-10-03T20:00:00-04:00,Louisiana,Arkansas State,0,57.9,,47.0,10.9,OVER,,43,,,,ESPN+,,0.71,10.9,STRONG
@@ -355,14 +355,14 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 7,Sat 10/17,1:30 PM,2026-10-17T13:30:00-04:00,Central Michigan,Western Michigan,0,49.8,,43.0,6.8,OVER,,35,,,,ESPN+,,0.71,6.8,STRONG
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Wyoming,Northern Illinois,0,52.1,,40.0,12.1,OVER,,64,,,,CW,,0.71,12.1,STRONG
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Air Force,UNLV,0,54.3,,47.0,7.3,OVER,,72,,,,CBSSN,,0.72,7.3,STRONG
-7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Georgia,Auburn,0,53.0,,48.5,4.5,OVER,,51,,1.0,23.0,ESPN,,0.71,4.5,LEAN
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Texas Tech,Arizona State,0,53.0,,48.5,4.5,OVER,,78,,9.0,,Fox,,0.73,4.5,LEAN
+7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Georgia,Auburn,0,53.0,,48.5,4.5,OVER,,51,,1.0,23.0,ESPN,,0.71,4.5,LEAN
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Miami (OH),Akron,0,51.4,,47.0,4.4,OVER,,48,,,,ESPN+,,0.71,4.4,LEAN
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Eastern Michigan,Toledo,0,49.6,,53.0,-3.4,UNDER,,48,,,,ESPN+,,0.72,3.4,LEAN
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Tennessee,Alabama,0,50.6,,53.5,-2.9,UNDER,,36,,7.0,13.0,ABC,,0.72,2.9,-
+7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Ole Miss,Missouri,0,57.0,,59.5,-2.5,UNDER,,34,,24.0,,SEC Network,,0.71,2.5,-
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Michigan,Penn State,0,45.0,,42.5,2.5,OVER,,39,,,,CBS,,0.71,2.5,-
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Duke,North Carolina,0,50.0,,47.5,2.5,OVER,,44,,,,ESPN2,,0.71,2.5,-
-7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Ole Miss,Missouri,0,57.0,,59.5,-2.5,UNDER,,34,,24.0,,SEC Network,,0.71,2.5,-
 7,Sat 10/17,3:30 PM,2026-10-17T15:30:00-04:00,Virginia Tech,Georgia Tech,0,54.7,,55.5,-0.8,UNDER,,58,,,,ACC Network,,0.71,0.8,-
 7,Sat 10/17,4:30 PM,2026-10-17T16:30:00-04:00,Rice,Tulsa,0,50.2,,46.0,4.2,OVER,,55,,,,ESPN+,,0.71,4.2,LEAN
 7,Sat 10/17,5:00 PM,2026-10-17T17:00:00-04:00,Louisiana,Troy,0,52.7,,49.5,3.2,OVER,,39,,,,ESPN+,,0.71,3.2,LEAN
@@ -683,8 +683,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 12,Sat 11/21,7:00 PM,2026-11-21T19:00:00-05:00,Miami,Virginia Tech,0,63.7,,61.0,2.7,OVER,,48,,6.0,,ESPN,,0.72,2.7,-
 12,Sat 11/21,7:00 PM,2026-11-21T19:00:00-05:00,Louisiana Tech,Arkansas State,0,55.6,,53.0,2.6,OVER,,51,,,,ESPN+,,0.71,2.6,-
 12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,Missouri,Kentucky,0,53.4,,48.5,4.9,OVER,,42,,,,SEC Network,,0.71,4.9,LEAN
-12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,Fresno State,Colorado State,0,68.3,,64.0,4.3,OVER,,91,,,,CW,,0.71,4.3,LEAN
 12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,California,Stanford,0,59.8,,55.5,4.3,OVER,,72,,,,ACC Network,,0.71,4.3,LEAN
+12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,Fresno State,Colorado State,0,68.3,,64.0,4.3,OVER,,91,,,,CW,,0.71,4.3,LEAN
 12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,Notre Dame,SMU,0,54.8,,57.0,-2.2,UNDER,,27,,3.0,,NBC,,0.71,2.2,-
 12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,Louisville,Pittsburgh,0,50.2,,50.5,-0.3,UNDER,,52,,,,ESPN2,,0.71,0.3,-
 12,Sat 11/21,7:30 PM,2026-11-21T19:30:00-05:00,South Carolina,Georgia,0,50.8,,51.0,-0.2,UNDER,,40,,,1.0,ABC,,0.71,0.2,-
@@ -710,8 +710,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 13,Fri 11/27,7:30 PM,2026-11-27T19:30:00-05:00,Wisconsin,Minnesota,0,42.5,,37.5,5.0,OVER,,33,,,,NBC,,0.71,5.0,STRONG
 13,Fri 11/27,7:30 PM,2026-11-27T19:30:00-05:00,Texas A&M,Texas,0,43.9,,40.5,3.4,OVER,,22,,,5.0,ABC,,0.72,3.4,LEAN
 13,Fri 11/27,9:00 PM,2026-11-27T21:00:00-05:00,Utah,West Virginia,0,61.4,,68.5,-7.1,UNDER,,80,,2.0,,Fox,,0.71,7.1,STRONG
-13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Charlotte,Navy,0,48.7,,55.5,-6.8,UNDER,,54,,,,ESPN+,,0.71,6.8,STRONG
 13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Ohio State,Michigan,0,45.3,,38.5,6.8,OVER,,45,,22.0,,Fox,,0.71,6.8,STRONG
+13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Charlotte,Navy,0,48.7,,55.5,-6.8,UNDER,,54,,,,ESPN+,,0.71,6.8,STRONG
 13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Syracuse,Notre Dame,0,59.7,,53.0,6.7,OVER,,69,,,3.0,ABC,,0.71,6.7,STRONG
 13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Kentucky,Louisville,0,50.2,,55.5,-5.3,UNDER,,45,,,,ESPN2,,0.71,5.3,STRONG
 13,Sat 11/28,12:00 PM,2026-11-28T12:00:00-05:00,Wyoming,UConn,0,52.6,,48.5,4.1,OVER,,27,,,,FS1,,0.72,4.1,LEAN
@@ -739,8 +739,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,South Florida,Tulane,0,50.9,,42.5,8.4,OVER,,58,,,,ESPN+,,0.71,8.4,STRONG
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Wake Forest,Duke,0,49.6,,56.0,-6.4,UNDER,,38,,4.0,,ESPN,,0.71,6.4,STRONG
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,UCLA,USC,0,50.2,,46.0,4.2,OVER,,55,,15.0,12.0,CBS,,0.71,4.2,LEAN
-13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Northern Illinois,UTEP,0,52.3,,48.5,3.8,OVER,,55,,,,MW+,,0.71,3.8,LEAN
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Bowling Green,Massachusetts,0,47.8,,44.0,3.8,OVER,,29,,,,ESPN+,,0.71,3.8,LEAN
+13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Northern Illinois,UTEP,0,52.3,,48.5,3.8,OVER,,55,,,,MW+,,0.71,3.8,LEAN
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Delaware,Jacksonville State,0,54.5,,58.0,-3.5,UNDER,,42,,,,CBSSN,,0.73,3.5,LEAN
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Georgia,Georgia Tech,0,59.1,,56.0,3.1,OVER,,63,,1.0,,ABC,,0.71,3.1,LEAN
 13,Sat 11/28,3:30 PM,2026-11-28T15:30:00-05:00,Stanford,SMU,0,58.7,,61.0,-2.3,UNDER,,69,,,,ACC Network,,0.71,2.3,-
@@ -759,8 +759,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 13,Sat 11/28,7:30 PM,2026-11-28T19:30:00-05:00,Oregon,Washington,0,53.1,,49.5,3.6,OVER,,60,,20.0,19.0,NBC,,0.71,3.6,LEAN
 13,Sat 11/28,9:00 PM,2026-11-28T21:00:00-05:00,UNLV,Nevada,0,47.6,,43.5,4.1,OVER,,48,,,,CBSSN,,0.71,4.1,LEAN
 13,Sat 11/28,9:00 PM,2026-11-28T21:00:00-05:00,Arizona,Arizona State,0,51.3,,54.0,-2.7,UNDER,,63,,14.0,,Fox,,0.71,2.7,-
-13,Sat 11/28,9:30 PM,2026-11-28T21:30:00-05:00,Utah State,Texas State,0,51.5,,52.0,-0.5,UNDER,,68,,,,USA Net,,0.71,0.5,-
 13,Sat 11/28,9:30 PM,2026-11-28T21:30:00-05:00,Houston,Baylor,0,56.0,,55.5,0.5,OVER,,57,,16.0,,ESPN2,,0.71,0.5,-
+13,Sat 11/28,9:30 PM,2026-11-28T21:30:00-05:00,Utah State,Texas State,0,51.5,,52.0,-0.5,UNDER,,68,,,,USA Net,,0.71,0.5,-
 13,Sat 11/28,10:00 PM,2026-11-28T22:00:00-05:00,Fresno State,Oregon State,0,56.4,,56.5,-0.1,UNDER,,48,,,,USA Net,,0.72,0.1,-
 13,Sat 11/28,11:00 PM,2026-11-28T23:00:00-05:00,Hawai'i,Sacramento State,0,52.4,,39.0,13.4,OVER,,29,,,,MW+,,0.71,13.4,STRONG
 14,Fri 12/04,6:00 PM,2026-12-04T18:00:00-05:00,Liberty,Jacksonville State,0,52.0,,52.0,-0.0,UNDER,,37,,,,CBSSN,,0.74,0.0,-
@@ -768,8 +768,8 @@ week,day,time,kick,home,away,neutral,proj_total,mkt_total,open_total,edge,side,m
 14,Fri 12/04,8:00 PM,2026-12-04T20:00:00-05:00,Boise State,San Diego State,0,56.1,,62.5,-6.4,UNDER,,45,,21.0,,USA Net,,0.74,6.4,STRONG
 14,Fri 12/04,8:00 PM,2026-12-04T20:00:00-05:00,Utah,Texas Tech,1,57.4,,61.0,-3.6,UNDER,,67,,2.0,9.0,ABC,,0.73,3.6,LEAN
 14,Fri 12/04,9:00 PM,2026-12-04T21:00:00-05:00,New Mexico,North Dakota State,0,48.0,,42.5,5.5,OVER,,57,,25.0,,CW,,0.73,5.5,STRONG
-14,Sat 12/05,12:00 PM,2026-12-05T12:00:00-05:00,Miami,Wake Forest,1,59.2,,58.5,0.7,OVER,,65,,6.0,4.0,ABC,,0.73,0.7,-
 14,Sat 12/05,12:00 PM,2026-12-05T12:00:00-05:00,Buffalo,Toledo,1,49.7,,49.0,0.7,OVER,,33,,,,ESPN,,0.74,0.7,-
+14,Sat 12/05,12:00 PM,2026-12-05T12:00:00-05:00,Miami,Wake Forest,1,59.2,,58.5,0.7,OVER,,65,,6.0,4.0,ABC,,0.73,0.7,-
 14,Sat 12/05,4:00 PM,2026-12-05T16:00:00-05:00,Georgia,Texas,1,47.9,45.0,44.5,3.4,OVER,-9.8,51,,1.0,5.0,ABC,2.0,0.73,3.4,LEAN
 14,Sat 12/05,8:00 PM,2026-12-05T20:00:00-05:00,UTSA,North Texas,0,64.4,,77.5,-13.1,UNDER,,77,,,,ABC,,0.74,13.1,STRONG
 14,Sat 12/05,8:00 PM,2026-12-05T20:00:00-05:00,Indiana,UCLA,1,46.8,,39.5,7.3,OVER,,52,,8.0,15.0,Fox,,0.73,7.3,STRONG
